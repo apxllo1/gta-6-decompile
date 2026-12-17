@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <Chunk Id="1000">
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="MicrosoftGame.Config" />
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="xbs_logo_150.png" />
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="xbs_logo_44.png" />
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="xbs_splash.png" />
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="xbs_logo_store.png" />
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="xbs_logo_480.png" />
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="resources.pri" />
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="appdata0.rpf" />
+  </Chunk>
+  <Chunk Id="1001">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="game_scarlett_master.exe" />
+  </Chunk>
+  <Chunk Id="1002">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="amd_fidelityfx_loader_xbox.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="amd_fidelityfx_upscaler_xbox.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="Bink2Scarlett.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="concrt140.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="libHttpClient.GDK.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="msvcp140.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="msvcp140_1.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="msvcp140_2.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="msvcp140_atomic_wait.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="msvcp140_codecvt_ids.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="vccorlib140.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="vcomp140.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="vcruntime140.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="vcruntime140_1.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="XboxBvhBuilder.dll" />
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="XCurl.dll" />
+  </Chunk>
+  <Chunk Id="1003">
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\graphics\" DestinationPath="\data\ttdb\graphics\" Include="ttdb_graphics.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\interiors\" DestinationPath="\data\ttdb\interiors\" Include="ttdb_interiors_0_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\interiors\" DestinationPath="\data\ttdb\interiors\" Include="ttdb_interiors_1_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\interiors\" DestinationPath="\data\ttdb\interiors\" Include="ttdb_interiors_2_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\interiors\" DestinationPath="\data\ttdb\interiors\" Include="ttdb_interiors_3_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\lighting\" DestinationPath="\data\ttdb\lighting\" Include="lighting.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_0_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_1_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_2_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_3_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_4_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_5_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_6_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\maps\" DestinationPath="\data\ttdb\maps\" Include="ttdb_maps_7_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="decorations_0_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="decorations_1_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="decorations_2_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="decorations_3_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="peds_loose.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="ttdb_peds_0_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="ttdb_peds_1_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="ttdb_peds_2_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\peds\" DestinationPath="\data\ttdb\peds\" Include="ttdb_peds_3_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\props\" DestinationPath="\data\ttdb\props\" Include="octa_imposters.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\props\" DestinationPath="\data\ttdb\props\" Include="ttdb_props_0_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\props\" DestinationPath="\data\ttdb\props\" Include="ttdb_props_1_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\props\" DestinationPath="\data\ttdb\props\" Include="ttdb_props_2_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\props\" DestinationPath="\data\ttdb\props\" Include="ttdb_props_3_3.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_0_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_1_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_2_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_3_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_4_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_5_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_6_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_7_7.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_image_based_0_1.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\terrain\" DestinationPath="\data\ttdb\terrain\" Include="ttdb_terrain_image_based_1_1.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\ui\" DestinationPath="\data\ttdb\ui\" Include="platform.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\ui\" DestinationPath="\data\ttdb\ui\" Include="ttdb_ui.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\vehicles\" DestinationPath="\data\ttdb\vehicles\" Include="ttdb_vehicles.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\vehicles\" DestinationPath="\data\ttdb\vehicles\" Include="ttdb_vehicles_loose_0_1.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\vehicles\" DestinationPath="\data\ttdb\vehicles\" Include="ttdb_vehicles_loose_1_1.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\vfx\" DestinationPath="\data\ttdb\vfx\" Include="ttdb_vfx.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\weapons\" DestinationPath="\data\ttdb\weapons\" Include="ttdb_weapons.ttpf" />
+    <FileGroup SourcePath=".\..\..\content\data\ttdb\weapons\" DestinationPath="\data\ttdb\weapons\" Include="weapon_liveries.ttpf" />
+  </Chunk>
+  <Chunk Id="1004">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="common.rpf" />
+  </Chunk>
+  <Chunk Id="1005">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="movies.rpf" />
+  </Chunk>
+  <Chunk Id="1006">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="shaders.rpf" />
+  </Chunk>
+  <Chunk Id="1007">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="anim.rpf" />
+  </Chunk>
+  <Chunk Id="1008">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="data.rpf" />
+  </Chunk>
+  <Chunk Id="1009">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="levels.rpf" />
+  </Chunk>
+  <Chunk Id="1010">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="navmeshes.rpf" />
+  </Chunk>
+  <Chunk Id="1011">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="packs.rpf" />
+  </Chunk>
+  <Chunk Id="1012">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="textures.rpf" />
+  </Chunk>
+  <Chunk Id="1013">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="audio.rpf" />
+  </Chunk>
+  <Chunk Id="1014">
+    <FileGroup SourcePath=".\..\..\content\" DestinationPath="\" Include="script.rpf" />
+  </Chunk>
+  <Chunk Id="3000">
+    <FileGroup SourcePath=".\..\..\packs\story000\content\data\ttdb\maps\" DestinationPath="\pack\story000\data\ttdb\maps\" Include="ttdb_maps.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\story000\content\data\ttdb\terrain\" DestinationPath="\pack\story000\data\ttdb\terrain\" Include="ttdb_terrain_image_based.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\story000\content\data\ttdb\vfx\" DestinationPath="\pack\story000\data\ttdb\vfx\" Include="ttdb_vfx.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\story000\content\" DestinationPath="\pack\story000\" Include="story000.rpf" />
+    <FileGroup SourcePath=".\..\..\packs\story000\content\" DestinationPath="\pack\story000\" Include="story000_script.rpf" />
+  </Chunk>
+  <Chunk Id="3001">
+    <FileGroup SourcePath=".\..\..\packs\story000_bvh4\content\" DestinationPath="\pack\story000_bvh4\" Include="story000_bvh4.rpf" />
+  </Chunk>
+  <Chunk Id="3002">
+    <FileGroup SourcePath=".\..\..\packs\story000_restofworld\content\" DestinationPath="\pack\story000_restofworld\" Include="story000_restofworld.rpf" />
+  </Chunk>
+  <Chunk Id="3003">
+    <FileGroup SourcePath=".\..\..\packs\shared_minigame000\content\" DestinationPath="\pack\shared_minigame000\" Include="shared_minigame000.rpf" />
+    <FileGroup SourcePath=".\..\..\packs\shared_minigame000\content\data\ttdb\maps\" DestinationPath="\pack\shared_minigame000\data\ttdb\maps\" Include="ttdb_maps.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\shared_minigame000\content\data\ttdb\terrain\" DestinationPath="\pack\shared_minigame000\data\ttdb\terrain\" Include="ttdb_terrain_image_based.ttpf" />
+  </Chunk>
+  <Chunk Id="3004">
+    <FileGroup SourcePath=".\..\..\packs\shared_minigame000_bvh4\content\" DestinationPath="\pack\shared_minigame000_bvh4\" Include="shared_minigame000_bvh4.rpf" />
+  </Chunk>
+  <Chunk Id="3005">
+    <FileGroup SourcePath=".\..\..\packs\core_licenses\content\" DestinationPath="\pack\core_licenses\" Include="core_licenses_data.rpf" />
+  </Chunk>
+  <Chunk Id="3006">
+    <FileGroup SourcePath=".\..\..\packs\core_bvh4\content\" DestinationPath="\pack\core_bvh4\" Include="core_bvh4.rpf" />
+  </Chunk>
+  <Chunk Id="3007">
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld\content\" DestinationPath="\pack\core_restofworld\" Include="core_restofworld.rpf" />
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld\content\data\ttdb\" DestinationPath="\pack\core_restofworld\data\ttdb\" Include="textures_loose.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld\content\data\ttdb\peds\" DestinationPath="\pack\core_restofworld\data\ttdb\peds\" Include="ttdb_peds.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld\content\data\ttdb\props\" DestinationPath="\pack\core_restofworld\data\ttdb\props\" Include="ttdb_props.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld\content\data\ttdb\ui\" DestinationPath="\pack\core_restofworld\data\ttdb\ui\" Include="ttdb_ui.ttpf" />
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld\content\data\ttdb\vfx\" DestinationPath="\pack\core_restofworld\data\ttdb\vfx\" Include="ttdb_vfx.ttpf" />
+  </Chunk>
+  <Chunk Id="3008">
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld001\content\" DestinationPath="\pack\core_restofworld001\" Include="core_restofworld001.rpf" />
+    <FileGroup SourcePath=".\..\..\packs\core_restofworld001\content\data\ttdb\ui\" DestinationPath="\pack\core_restofworld001\data\ttdb\ui\" Include="ttdb_ui.ttpf" />
+  </Chunk>
+  <Chunk Id="3009" Marker="Launch">
+    <FileGroup SourcePath=".\" DestinationPath="\" Include="Update.alignmentchunk" />
+  </Chunk>
+</Package>
