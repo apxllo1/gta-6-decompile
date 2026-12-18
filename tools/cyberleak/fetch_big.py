@@ -56,12 +56,39 @@ def main():
     with open(os.path.join(IDX, "parts.csv")) as f:
         url = {r["part"]: r["url"] for r in csv.DictReader(f)}[part]
 
-    head = rng(url, off, off + 30 + 4096)
-    if head[:4] != b"PK\x03\x04":
-        sys.exit("bad local header for %s at %d (got %r); manifest offset is stale" % (name, off, head[:4]))
-    nlen, elen = struct.unpack("<HH", head[26:30])
+    # The manifest offset is the central-directory local-header offset and can be
+    # a few bytes off (peds_loose.ttpf: 88 past the real header). Search around
+    # it for the local header carrying this name, and refuse anything else.
+    w = 8192
+    head = rng(url, max(0, off - w), off + w + 30 + 4096)
+    base = max(0, off - w)
+    want = name.encode()
+    hdr = None
+    pos = 0
+    while True:
+        i = head.find(b"PK\x03\x04", pos)
+        if i < 0:
+            break
+        pos = i + 1
+        hnlen, helen = struct.unpack("<HH", head[i + 26:i + 30])
+        if hnlen != len(want) or head[i + 30:i + 30 + hnlen] != want:
+            continue
+        if i + 30 + hnlen > len(head):
+            continue
+        hn = head[i + 30:i + 30 + hnlen]
+        huf = head[i + 18:i + 22] and struct.unpack("<I", head[i + 18:i + 22])[0]
+        hus = struct.unpack("<I", head[i + 22:i + 26])[0]
+        hcrc = struct.unpack("<I", head[i + 14:i + 18])[0]
+        hmeth = struct.unpack("<H", head[i + 8:i + 10])[0]
+        if hn == want and (huf == csize or huf == 0xffffffff) and (hus in (usize, 0xffffffff)) and hmeth in (0, 8) and (hcrc in (crc, 0)):
+            hdr = i
+            break
+    if hdr is None:
+        sys.exit("no local header for %s near %d (searched %d bytes); manifest offset is stale or the entry is gone" % (name, off, len(head)))
+    off = base + hdr
+    nlen, elen = struct.unpack("<HH", head[hdr + 26:hdr + 30])
     start = off + 30 + nlen + elen
-    method = struct.unpack("<H", head[8:10])[0]
+    method = struct.unpack("<H", head[hdr + 8:hdr + 10])[0]
     out = os.path.join(OUT, *name.split("/"))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     part_path = out + ".part"
@@ -96,8 +123,12 @@ def main():
     done = state["done"]
     crc_run = state["crc"]
     run_slices = 0
+    # For a deflate entry the file holds decompressed bytes, so it must be
+    # appended to. Seeking to the compressed offset "done" padded it with zeros
+    # and truncated the output (peds_loose.ttpf came out 131512833 instead of
+    # 135676160). Position is stated explicitly for both modes now.
     with open(part_path, "r+b" if method == 0 else "wb") as o:
-        o.seek(done)
+        o.seek(done if method == 0 else 0)
         while done < csize:
             hi = min(done + slice_bytes, csize)
             for attempt in range(4):
@@ -112,7 +143,6 @@ def main():
             o.flush()
             crc_run = zlib.crc32(data, crc_run) & 0xffffffff
             done = hi
-            o.seek(done)
             state.update(done=done, crc=crc_run, slices=state["slices"] + 1)
             run_slices += 1
             tmp = state_path + ".tmp"
