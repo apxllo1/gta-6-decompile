@@ -57,6 +57,8 @@ def main():
         url = {r["part"]: r["url"] for r in csv.DictReader(f)}[part]
 
     head = rng(url, off, off + 30 + 4096)
+    if head[:4] != b"PK\x03\x04":
+        sys.exit("bad local header for %s at %d (got %r); manifest offset is stale" % (name, off, head[:4]))
     nlen, elen = struct.unpack("<HH", head[26:30])
     start = off + 30 + nlen + elen
     method = struct.unpack("<H", head[8:10])[0]
