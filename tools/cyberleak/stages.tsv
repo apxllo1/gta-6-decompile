@@ -1,0 +1,61 @@
+stage	part	name	size	comp	crc	method
+S0 under 1 GB	PART5	data/ttdb/lighting/lighting.ttpf	151531776	150352910	4f78c7c9	8
+S0 under 1 GB	PART4	pack/shared_minigame000/data/ttdb/maps/ttdb_maps.ttpf	193522176	191932806	c3f0990b	8
+S0 under 1 GB	PART5	data/ttdb/vehicles/ttdb_vehicles.ttpf	195418624	194413642	c352ede9	8
+S0 under 1 GB	PART4	pack/story000_restofworld/story000_restofworld.rpf	198354992	195504850	89b1069d	8
+S0 under 1 GB	PART4	pack/story000/data/ttdb/terrain/ttdb_terrain_image_based.ttpf	222333440	222034712	b291b144	8
+S0 under 1 GB	PART5	data/ttdb/vfx/ttdb_vfx.ttpf	238897664	236990815	48c9859c	8
+S0 under 1 GB	PART3	gameos.xvd	348069888	346645159	b5812e84	8
+S0 under 1 GB	PART1	shaders.rpf	411695600	366720324	f34367c2	8
+S0 under 1 GB	PART1	data.rpf	481544304	439407545	83f204f4	8
+S0 under 1 GB	PART5	data/ttdb/peds/decorations_2_3.ttpf	491507456	486866465	657df98c	8
+S0 under 1 GB	PART5	data/ttdb/peds/decorations_0_3.ttpf	494316032	489675891	aaf1b044	8
+S0 under 1 GB	PART5	data/ttdb/peds/decorations_3_3.ttpf	497391360	492818961	23ed9938	8
+S0 under 1 GB	PART5	data/ttdb/peds/decorations_1_3.ttpf	510001152	505405502	50fa70d3	8
+S0 under 1 GB	PART4	pack/story000/data/ttdb/maps/ttdb_maps.ttpf	697378560	691496863	f69a7407	8
+S0 under 1 GB	PART5	data/ttdb/weapons/weapon_liveries.ttpf	739758848	737110886	d7cfd47a	8
+S0 under 1 GB	PART4	pack/shared_minigame000/shared_minigame000.rpf	810581008	769003840	f28a33f2	8
+S0 under 1 GB	PART5	data/ttdb/vehicles/ttdb_vehicles_loose_0_1.ttpf	838474496	825492374	94cb2a56	8
+S0 under 1 GB	PART5	data/ttdb/ui/ttdb_ui.ttpf	845115648	839715187	034c6c25	8
+S0 under 1 GB	PART5	data/ttdb/interiors/ttdb_interiors_2_3.ttpf	881431552	869052453	c44cccef	8
+S0 under 1 GB	PART5	data/ttdb/interiors/ttdb_interiors_0_3.ttpf	883202048	871046144	8bc5b1fd	8
+S0 under 1 GB	PART5	data/ttdb/vehicles/ttdb_vehicles_loose_1_1.ttpf	890206208	876944939	ae9ab434	8
+S0 under 1 GB	PART5	data/ttdb/interiors/ttdb_interiors_1_3.ttpf	898113536	885958487	a701e7a0	8
+S0 under 1 GB	PART5	data/ttdb/interiors/ttdb_interiors_3_3.ttpf	900875008	888689482	3a1e5c02	8
+S0 under 1 GB	PART5	data/ttdb/peds/ttdb_peds_2_3.ttpf	937699072	928856192	facf847c	8
+S0 under 1 GB	PART5	data/ttdb/peds/ttdb_peds_0_3.ttpf	953116416	943974551	d300f7d7	8
+S0 under 1 GB	PART5	data/ttdb/peds/ttdb_peds_3_3.ttpf	957291520	948166763	ff37ca9c	8
+S0 under 1 GB	PART5	data/ttdb/peds/ttdb_peds_1_3.ttpf	965556736	956313488	c73bca7e	8
+S0 under 1 GB	PART5	data/ttdb/props/octa_imposters.ttpf	983620352	980853958	ea01992a	8
+S1 1-5 GB	PART5	data/ttdb/props/ttdb_props_2_3.ttpf	1239990784	1223585597	039947d0	8
+S1 1-5 GB	PART5	data/ttdb/props/ttdb_props_1_3.ttpf	1256908800	1240644798	f66e7bf2	8
+S1 1-5 GB	PART4	pack/core_restofworld/core_restofworld.rpf	1295760752	1280720482	7c79bf68	8
+S1 1-5 GB	PART5	data/ttdb/props/ttdb_props_0_3.ttpf	1304458240	1287501941	d113c583	8
+S1 1-5 GB	PART5	data/ttdb/props/ttdb_props_3_3.ttpf	1328911616	1311781431	43c23761	8
+S1 1-5 GB	PART5	data/ttdb/weapons/ttdb_weapons.ttpf	1421518080	1416826153	69a4ca48	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_6_7.ttpf	1745923072	1719376457	e1ab29c2	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_1_7.ttpf	1746187776	1719587161	4b48e655	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_7_7.ttpf	1755748608	1729494620	b87947de	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_0_7.ttpf	1765679616	1738665666	00d66bd9	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_3_7.ttpf	1787349760	1760374515	d11407bc	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_4_7.ttpf	1791670784	1764442780	3483eb60	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_2_7.ttpf	1818806528	1791409076	5a84c6f9	8
+S1 1-5 GB	PART5	data/ttdb/maps/ttdb_maps_5_7.ttpf	1840029440	1812823352	529d72be	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_image_based_1_1.ttpf	1890978048	1888169413	03e0c862	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_image_based_0_1.ttpf	1946070528	1943416038	71c6a0d0	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_5_7.ttpf	2674379008	2658312065	700b8640	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_6_7.ttpf	2688808960	2672845013	3a456d85	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_3_7.ttpf	2718679808	2702654471	0ad31547	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_1_7.ttpf	2739444480	2722796100	1e8ed3db	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_4_7.ttpf	2741339648	2725523725	048a43a0	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_0_7.ttpf	2775084288	2759259688	27378932	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_2_7.ttpf	2780145920	2763418190	2335a695	8
+S1 1-5 GB	PART5	data/ttdb/terrain/ttdb_terrain_7_7.ttpf	2828296704	2811687926	60b4cf78	8
+S1 1-5 GB	PART3	anim.rpf	4407626384	4216777455	0b367218	8
+S1 1-5 GB	PART1	packs.rpf	4798213264	4633107439	90921b99	8
+S2 5-25 GB	PART1	navmeshes.rpf	6707512496	6387798714	fe2d2e8c	8
+S2 5-25 GB	PART4	pack/core_bvh4/core_bvh4.rpf	8297921520	7447989261	a2532fb7	8
+S2 5-25 GB	PART1	movies.rpf	8832481776	8766367837	e311b0dc	8
+S2 5-25 GB	PART4	pack/story000/story000.rpf	20022508672	18212385271	8611f109	8
+S3 over 25 GB	PART3	audio.rpf	28543454672	23901377846	200b4844	8
+S3 over 25 GB	PART2	levels.rpf	76155065056	74343148163	0f50335c	8
